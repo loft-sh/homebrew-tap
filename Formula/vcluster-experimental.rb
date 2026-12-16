@@ -5,7 +5,7 @@
 class VclusterExperimental < Formula
   desc "Creates fully functional tenant clusters inside host cluster's namespace"
   homepage "https://www.vcluster.com"
-  version "0.38.1-rc.9"
+  version "0.38.1-rc.10"
   license "Apache-2.0"
 
   depends_on "helm"
@@ -13,16 +13,16 @@ class VclusterExperimental < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/loft-sh/vcluster/releases/download/v0.38.1-rc.9/vcluster-darwin-amd64"
-      sha256 "95133f139824af96cad205da8e0caeb1559f37111ef907d3639be3d1f5555406"
+      url "https://github.com/loft-sh/vcluster/releases/download/v0.38.1-rc.10/vcluster-darwin-amd64"
+      sha256 "ac389ecec07629d87d1768b8c5cd8c5d63910b5f18c8475a55d610eedf0e6f72"
 
       define_method(:install) do
         bin.install "vcluster-darwin-amd64" => "vcluster"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/loft-sh/vcluster/releases/download/v0.38.1-rc.9/vcluster-darwin-arm64"
-      sha256 "5d9d6f533e9359f6627d67551a4df0ddad18719916f21a8691391c21854a3998"
+      url "https://github.com/loft-sh/vcluster/releases/download/v0.38.1-rc.10/vcluster-darwin-arm64"
+      sha256 "5d29df1779a9852370d10faf174e53f37d0d1e9ebc543e7b66788ff87f231b46"
 
       define_method(:install) do
         bin.install "vcluster-darwin-arm64" => "vcluster"
@@ -32,15 +32,15 @@ class VclusterExperimental < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/loft-sh/vcluster/releases/download/v0.38.1-rc.9/vcluster-linux-amd64"
-      sha256 "a68c4c03ea2117a4108cfea3b028757fd9706ba54b9db4b5ca8c796e414abd65"
+      url "https://github.com/loft-sh/vcluster/releases/download/v0.38.1-rc.10/vcluster-linux-amd64"
+      sha256 "7922246acf0ecd19b6f2f76510a37d3aed61efcfc3d8f9c071fc3d51dd9e98e4"
       define_method(:install) do
         bin.install "vcluster-linux-amd64" => "vcluster"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/loft-sh/vcluster/releases/download/v0.38.1-rc.9/vcluster-linux-arm64"
-      sha256 "a586cea88e1090d051032730106401a68a771290c918a26148dc9e16865e6838"
+      url "https://github.com/loft-sh/vcluster/releases/download/v0.38.1-rc.10/vcluster-linux-arm64"
+      sha256 "78e3e4942376779690d65a5fe82840fa0d756d88cb0abc7925c3443db63a4cfb"
       define_method(:install) do
         bin.install "vcluster-linux-arm64" => "vcluster"
       end
